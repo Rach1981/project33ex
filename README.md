@@ -1,0 +1,1 @@
+When  you press on touchscreen, it sends X and Y coordonates to the arduino. It uses a touchscreen libary and gets the position. The program splits the screen into sections and arduino uses if conditions to see which area was touched. So each area can do something different like turn on Led, control motor, change screen color or show text.
